@@ -1,6 +1,6 @@
 Welcome to the Public Venture Fund wiki. 
 
-**What is the Public Venture Fund? **
+**What is the Public Venture Fund?**
 
 The public venture fund is a fund that invests and supports startups over their lifecycle. 
 
