@@ -13,8 +13,8 @@ Members get paid according to the work they do and the reputation they hold, ens
 **How do Colony members get paid?**
 Members are paid in 2 ways: 
 
-a) Through DAI, the stable coin made by MakerDao that is stable with the US Dollar
-b) Through it's native ERC20 token (name to be announced soon) which records members's contributions and reputation 
+1. Through DAI, the stable coin made by MakerDao that is stable with the US Dollar
+2. Through it's native ERC20 token (name to be announced soon) which records members's contributions and reputation 
 
 **Who can join the Public Venture Fund? **
 
